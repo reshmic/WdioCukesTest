@@ -1,0 +1,17 @@
+Install nvm for windows
+Use nvm to manage different node versions
+Install node => nvm install <node version>
+nvm use <node version>
+
+Init
+----
+npm init -y
+npm init wdio
+
+Run
+---
+npx wdio or npm run wdio
+
+Auto gen step-defn
+------------------
+.\node_modules\.bin\cucumber-js
